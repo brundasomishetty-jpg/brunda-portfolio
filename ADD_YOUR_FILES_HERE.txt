@@ -1,0 +1,1 @@
+Add optional profile.jpg, resume.pdf, certificate-outskill.jpg and certificate-be10x.jpg here.
